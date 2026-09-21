@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Volodymyr 👋
 
-<!--
-**userlinux27/userlinux27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI · Python · QA · Automation
 
-Here are some ideas to get you started:
+I’m a practical technology professional interested in **AI, Python, software quality, and automation**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build and test real-world applications, explore AI-assisted development, and work with tools and workflows that improve software reliability and efficiency.
+
+### 🔧 What I work with
+
+* **Python** — application development, automation, APIs
+* **AI / LLMs** — practical AI integration and experimentation
+* **QA & Software Testing** — functional testing, debugging, validation
+* **Automation** — scripts, workflows, and process improvement
+* **FastAPI** — backend applications and APIs
+* **Docker** — containerized development and deployment
+* **Git / GitHub** — version control and project workflows
+* **Linux / Windows / WSL** — development and troubleshooting
+
+### 🚀 Current focus
+
+* Building practical AI-powered applications
+* Improving software quality through systematic testing
+* Exploring local and cloud-based LLM workflows
+* Automating repetitive development and business processes
+* Turning ideas into working, testable software
+
+### 📌 Projects
+
+I use GitHub to document practical projects, experiments, and tools related to **AI, Python, automation, and software quality**.
+
+### 📫 Contact
+
+**Email:** userlinux27@gmail.com
+
